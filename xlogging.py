@@ -2,15 +2,16 @@
 import bdb
 import sys
 import os
+from pathlib import Path
 from loguru._handler import Message
 from loguru import logger as _logger
 import dotenv
 
 
 dotenv.load_dotenv()
-PROJECT_ROOT = os.getenv('PROJECT_ROOT')
-DATA_FILE_PATH = f'{PROJECT_ROOT}/logs/xdata.log'
-LOG_FILE_PATH = f'{PROJECT_ROOT}/logs/xlogging.log'
+PROJECT_ROOT = Path(os.getenv('PROJECT_ROOT') or Path(__file__).parent).resolve()
+DATA_FILE_PATH = PROJECT_ROOT / 'logs' / 'xdata.log'
+LOG_FILE_PATH = PROJECT_ROOT / 'logs' / 'xlogging.log'
 
 stdout_lavel = 'DEBUG'
 stderr_level = 'ERROR'
