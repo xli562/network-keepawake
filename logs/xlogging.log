@@ -1,0 +1,12 @@
+2026-12-08 13:18:01.697 +08:00 | INFO     | __main__:access_page:32 - Access success, url = https://bandcamp.com/
+2026-12-08 13:19:04.951 +08:00 | WARNING  | __main__:access_page:30 - Access failed, url = https://shopeemobile.com/
+2026-12-08 13:22:11.868 +08:00 | INFO     | __main__:access_page:32 - Access success, url = https://azure.com/
+2026-12-08 13:25:40.713 +08:00 | WARNING  | __main__:access_page:30 - Access failed, url = https://msedge.net/
+2026-12-08 13:28:48.926 +08:00 | INFO     | __main__:access_page:32 - Access success, url = https://worldbank.org/
+2026-12-08 13:29:17.273 +08:00 | WARNING  | __main__:access_page:30 - Access failed, url = https://namecheap.com/
+2026-12-08 13:42:00.112 +08:00 | WARNING  | __main__:access_page:30 - Access failed, url = https://msedge.net/
+2026-12-08 13:42:42.187 +08:00 | INFO     | __main__:access_page:32 - Access success, url = https://ups.com/
+2026-12-08 13:44:48.268 +08:00 | INFO     | __main__:access_page:32 - Access success, url = https://ip-api.com/
+2026-12-08 13:45:37.463 +08:00 | WARNING  | __main__:access_page:30 - Access failed, url = https://bloomberg.com/
+2026-12-08 13:47:38.673 +08:00 | WARNING  | __main__:access_page:30 - Access failed, url = https://nintendo.net/
+2026-12-08 13:50:52.665 +08:00 | INFO     | __main__:access_page:32 - Access success, url = https://networkadvertising.org/
